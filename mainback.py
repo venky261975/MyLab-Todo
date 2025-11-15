@@ -8,6 +8,7 @@ from contextlib import contextmanager
 import os
 
 app = FastAPI()
+# FastAPI  test
 
 # Database setup
 DB_NAME = "todos.db"
